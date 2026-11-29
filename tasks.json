@@ -2080,8 +2080,10 @@
   {
     "id": 1795959189122,
     "title": "Assemble Ava’s dresser",
-    "done": false,
-    "doneOn": [],
+    "done": true,
+    "doneOn": [
+      "2026-11-29"
+    ],
     "date": "2026-11-29",
     "recur": "",
     "recurN": 1,
