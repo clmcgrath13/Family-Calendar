@@ -2047,6 +2047,21 @@
     ]
   },
   {
+    "id": 1795959189122,
+    "title": "Assemble Ava’s dresser",
+    "done": false,
+    "doneOn": [],
+    "date": "2026-11-29",
+    "recur": "",
+    "recurN": 1,
+    "recurDays": [],
+    "timeOfDay": "",
+    "stayUntilDone": true,
+    "who": [
+      "Dad"
+    ]
+  },
+  {
     "id": 1795959151786,
     "title": "Set up movie screen",
     "done": false,
@@ -2075,21 +2090,6 @@
     "who": [
       "Dad",
       "Collin"
-    ]
-  },
-  {
-    "id": 1795959189122,
-    "title": "Assemble Ava’s dresser",
-    "done": false,
-    "doneOn": [],
-    "date": "2026-11-29",
-    "recur": "",
-    "recurN": 1,
-    "recurDays": [],
-    "timeOfDay": "",
-    "stayUntilDone": true,
-    "who": [
-      "Dad"
     ]
   }
 ]
