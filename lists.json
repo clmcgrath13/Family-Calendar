@@ -191,9 +191,14 @@
       {
         "t": "Playroom Highhats",
         "d": false
+      },
+      {
+        "t": "fix outlets  in  collins room",
+        "d": false
       }
     ],
     "_history": [
+      "fix outlets  in  collins room",
       "Playroom Highhats",
       "fix slime spots on ceiling",
       "Run circuits for basement outlets",
