@@ -11,6 +11,10 @@
       {
         "t": "string cheese",
         "d": false
+      },
+      {
+        "t": "tortilla chips",
+        "d": false
       }
     ],
     "_history": [
