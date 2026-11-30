@@ -2084,10 +2084,8 @@
   {
     "id": 1795959170909,
     "title": "Assemble Ava’s night stand",
-    "done": true,
-    "doneOn": [
-      "2026-11-29"
-    ],
+    "done": false,
+    "doneOn": [],
     "date": "2026-11-29",
     "recur": "",
     "recurN": 1,
