@@ -181,7 +181,8 @@
       },
       {
         "t": "fix slime spots on ceiling",
-        "d": false
+        "d": true,
+        "doneDate": "2026-11-30"
       },
       {
         "t": "Playroom Highhats",
