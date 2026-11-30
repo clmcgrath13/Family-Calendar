@@ -173,7 +173,8 @@
       },
       {
         "t": "Fix Kids Bathroom Sink Area",
-        "d": false
+        "d": true,
+        "doneDate": "2026-11-30"
       },
       {
         "t": "Run circuits for basement outlets",
