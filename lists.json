@@ -132,8 +132,14 @@
     "id": 1788976903264,
     "name": "Home Depot",
     "icon": "tools",
-    "items": [],
+    "items": [
+      {
+        "t": "Molding",
+        "d": false
+      }
+    ],
     "_history": [
+      "Molding",
       "Wire staples",
       "interior door",
       "2x4s",
