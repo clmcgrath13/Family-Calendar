@@ -10,11 +10,13 @@
       },
       {
         "t": "string cheese",
-        "d": false
+        "d": true,
+        "doneDate": "2026-12-01"
       },
       {
         "t": "tortilla chips",
-        "d": false
+        "d": true,
+        "doneDate": "2026-12-01"
       }
     ],
     "_history": [
