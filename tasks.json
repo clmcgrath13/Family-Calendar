@@ -49,9 +49,7 @@
     "id": 1776338972212,
     "title": "Take out Recycling (cardboard)",
     "done": true,
-    "doneOn": [
-      "2026-10-01"
-    ],
+    "doneOn": [],
     "date": "2026-04-16",
     "recur": "weekly",
     "recurN": 2,
@@ -266,9 +264,7 @@
     "id": 1776040445132,
     "title": "Fix deck hot tub camera",
     "done": true,
-    "doneOn": [
-      "2026-10-01"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -841,7 +837,6 @@
     "title": "Change Hot Tub Filter",
     "done": true,
     "doneOn": [
-      "2026-10-01",
       "2026-11-16"
     ],
     "date": "2026-05-15",
@@ -1227,9 +1222,7 @@
     "id": 1783017317188,
     "title": "Test Generator",
     "done": true,
-    "doneOn": [
-      "2026-10-01"
-    ],
+    "doneOn": [],
     "date": "2026-07-01",
     "recur": "monthly",
     "recurN": 3,
@@ -1261,9 +1254,7 @@
     "id": 1783017366713,
     "title": "Rotate Couch Cushions",
     "done": true,
-    "doneOn": [
-      "2026-10-01"
-    ],
+    "doneOn": [],
     "date": "2026-07-01",
     "recur": "monthly",
     "recurN": 3,
@@ -1313,9 +1304,7 @@
     "id": 1783017455317,
     "title": "Clean Stove Exhaust Fan",
     "done": true,
-    "doneOn": [
-      "2026-10-01"
-    ],
+    "doneOn": [],
     "date": "2026-07-01",
     "recur": "monthly",
     "recurN": 3,
@@ -1364,9 +1353,7 @@
     "id": 1783017530400,
     "title": "Clean Bathroom Light",
     "done": true,
-    "doneOn": [
-      "2026-10-01"
-    ],
+    "doneOn": [],
     "date": "2026-07-01",
     "recur": "monthly",
     "recurN": 3,
@@ -2051,8 +2038,10 @@
   {
     "id": 1795959189122,
     "title": "Assemble Ava’s dresser",
-    "done": false,
-    "doneOn": [],
+    "done": true,
+    "doneOn": [
+      "2026-12-01"
+    ],
     "date": "2026-11-29",
     "recur": "",
     "recurN": 1,
