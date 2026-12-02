@@ -9,16 +9,6 @@
         "d": false
       },
       {
-        "t": "string cheese",
-        "d": true,
-        "doneDate": "2026-12-01"
-      },
-      {
-        "t": "tortilla chips",
-        "d": true,
-        "doneDate": "2026-12-01"
-      },
-      {
         "t": "parmesean cheese",
         "d": false
       }
