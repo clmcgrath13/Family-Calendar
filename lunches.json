@@ -255,6 +255,10 @@
     "2026-12-01": {
       "name": "Chili & Chips",
       "type": "custom"
+    },
+    "2026-12-02": {
+      "name": "Bagel W/ Cream Cheese",
+      "type": "custom"
     }
   },
   "Ava": {
@@ -447,7 +451,7 @@
   ],
   "_mealHistory": {
     "Lentil Soup": 6,
-    "Bagel W/ Cream Cheese": 19,
+    "Bagel W/ Cream Cheese": 20,
     "Chili & Chips": 11,
     "Chicken Parm": 1,
     "Pasta": 1,
