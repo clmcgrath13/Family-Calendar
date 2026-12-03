@@ -259,6 +259,10 @@
     "2026-12-02": {
       "name": "Bagel W/ Cream Cheese",
       "type": "custom"
+    },
+    "2026-12-03": {
+      "name": "Chicken Noodle Soup",
+      "type": "custom"
     }
   },
   "Ava": {
@@ -460,7 +464,7 @@
     "Chicken Parm": 1,
     "Pasta": 1,
     "Pasta With Red Sauce": 11,
-    "Chicken Noodle Soup": 13,
+    "Chicken Noodle Soup": 14,
     "Chicken Noodle  Soup": 1,
     "Burrito": 1
   }
