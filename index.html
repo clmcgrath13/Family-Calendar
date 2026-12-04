@@ -1411,7 +1411,7 @@ body {
     <svg viewBox="0 0 20 20" fill="none"><path d="M10 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z" stroke="currentColor" stroke-width="1.5"/><path d="M16.5 10c0-.34-.03-.67-.08-1l1.5-1.17-1.5-2.6-1.77.72a6 6 0 00-1.72-1l-.27-1.95h-3l-.27 1.95a6 6 0 00-1.72 1L5.58 5.23l-1.5 2.6 1.5 1.17A6.1 6.1 0 005.5 10c0 .34.03.67.08 1l-1.5 1.17 1.5 2.6 1.77-.72a6 6 0 001.72 1l.27 1.95h3l.27-1.95a6 6 0 001.72-1l1.77.72 1.5-2.6-1.5-1.17c.05-.33.08-.66.08-1z" stroke="currentColor" stroke-width="1.5"/></svg>
     <span class="nav-lbl">Settings</span>
   </button>
-  <div style="font-size:9px;color:#333;text-align:center;padding:4px 0 2px;user-select:none">v13.3</div>
+  <div style="font-size:9px;color:#333;text-align:center;padding:4px 0 2px;user-select:none">v13.4</div>
 </nav>
 
 <!-- Mobile bottom nav (hidden on desktop via CSS) -->
@@ -2084,7 +2084,7 @@ function utb(){
     if(showMobSettings){
       nowBar.style.display = 'flex';
       nowBar.innerHTML = `<div style="font-family:'DM Serif Display',serif;font-size:22px;font-weight:400;color:var(--text)">Settings</div>
-        <div style="font-size:11px;color:var(--muted);font-weight:600;margin-left:6px;align-self:flex-end;padding-bottom:3px">v13.3</div>`;
+        <div style="font-size:11px;color:var(--muted);font-weight:600;margin-left:6px;align-self:flex-end;padding-bottom:3px">v13.4</div>`;
     } else {
       nowBar.style.display = showNow ? 'flex' : 'none';
       if(showNow && nowBar.querySelector('#tb-now-date') === null){
@@ -5082,6 +5082,8 @@ function rSettings(){
           </button>
         </div>
 
+        ${kwSettingsCard()}
+
         <div class="set-card" style="margin-top:16px">
           <div class="set-section-title">GitHub Storage</div>
           <p style="font-size:11px;color:var(--muted);margin-bottom:12px">Token: <code style="font-size:10px">${window.GITHUB_TOKEN ? window.GITHUB_TOKEN.slice(0,12)+'…' : 'not set'}</code><br>Repo: <code style="font-size:10px">${window.GITHUB_OWNER||'?'}/${window.GITHUB_REPO||'?'}</code></p>
@@ -6538,6 +6540,9 @@ const GCAL_API_KEY     = window.GCAL_API_KEY     || '';
 const GCAL_CALENDAR_ID = window.GCAL_CALENDAR_ID || 'primary';
 const GCAL_API         = 'https://www.googleapis.com/calendar/v3';
 
+// Keyword → member assignments: [{ kw:'dance', who:'Ava' }]. Persisted in calendar.json.
+let calKeywords = [];
+
 // Tag → member mapping for bracket tags like [Collin], [Ava], [Amanda], [All]
 function buildTagMap(){
   const map = {};
@@ -6552,15 +6557,37 @@ function buildTagMap(){
   return map;
 }
 
-function parseGcalWho(title, desc){
-  const tagMap = buildTagMap();
-  const text = (title||'') + ' ' + (desc||'');
-  const match = text.match(/\[([^\]]+)\]/i);
-  if(match){
-    const key = match[1].toLowerCase().trim();
-    if(tagMap[key]) return tagMap[key];
+// Everything in an invite that keywords are matched against
+function _gcalSearchText(gev){
+  const parts = [gev.summary, gev.description, gev.location,
+                 gev.organizer && gev.organizer.displayName, gev.organizer && gev.organizer.email];
+  (gev.attendees || []).forEach(a => { parts.push(a.displayName, a.email); });
+  return parts.filter(Boolean).join(' ').replace(/<[^>]+>/g, ' ').toLowerCase();
+}
+
+// Assign people from: (1) a [Name] tag in title/description, as before,
+// plus (2) every keyword found anywhere in the invite (case-insensitive substring).
+// Everyone who matches is assigned.
+function parseGcalWho(gev){
+  const tagMap  = buildTagMap();
+  const found   = new Set();
+
+  const titleDesc = (gev.summary || '') + ' ' + (gev.description || '');
+  const tagMatch  = titleDesc.match(/\[([^\]]+)\]/i);
+  if(tagMatch){
+    const key = tagMatch[1].toLowerCase().trim();
+    if(tagMap[key]) tagMap[key].forEach(n => found.add(n));
   }
-  return []; // no [Name] tag — unassigned, will use group color
+
+  const haystack = _gcalSearchText(gev);
+  calKeywords.forEach(({kw, who}) => {
+    const k = (kw || '').trim().toLowerCase();
+    if(!k || !who) return;
+    if(!members.some(m => m.name === who)) return;
+    if(haystack.includes(k)) found.add(who);
+  });
+
+  return [...found];
 }
 
 function cleanGcalTitle(title){
@@ -6590,7 +6617,7 @@ function gcalToLocal(gev){
     title   : cleanGcalTitle(gev.summary),
     date, endDate, time, end,
     allDay  : isAllDay,
-    who     : parseGcalWho(gev.summary, gev.description),
+    who     : parseGcalWho(gev),
     loc     : gev.location || '',
     desc    : gev.description || '',
   };
@@ -7056,11 +7083,62 @@ async function calLoad(){
     const loaded = JSON.parse(json);
     if(loaded && typeof loaded==='object') calOverrides = loaded;
     _calLoaded = true;
+    calKeywords = Array.isArray(calOverrides._keywords) ? calOverrides._keywords : [];
     applyCalOverrides();
+    if(GCAL_API_KEY) gcalFetch(); // re-map events now that keywords are known
   } catch(e){ console.error('calendar.json load failed:', e); _calLoaded=true; }
 }
 
 // Merge calOverrides into the evs array for all GCal events
+// ── KEYWORD ASSIGNMENT (Settings) ──────────────────────────────────────────
+function kwCommit(){
+  calOverrides._keywords = calKeywords;
+  calSaveNow();
+  if(GCAL_API_KEY) gcalFetch(); // re-map every calendar event with the new keywords
+  render();
+}
+function kwAdd(){
+  const kwEl = document.getElementById('kw-new-text');
+  const whoEl = document.getElementById('kw-new-who');
+  const kw  = (kwEl?.value || '').trim();
+  const who = whoEl?.value || '';
+  if(!kw || !who) return;
+  calKeywords.push({ kw, who });
+  kwCommit();
+}
+function kwDel(i){
+  calKeywords.splice(i, 1);
+  kwCommit();
+}
+function kwSetWho(i, who){
+  if(!calKeywords[i]) return;
+  calKeywords[i].who = who;
+  kwCommit();
+}
+function kwEsc(v){ return String(v).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;'); }
+function kwSettingsCard(){
+  const memberOpts = members.map(m => `<option value="${kwEsc(m.name)}">${kwEsc(m.name)}</option>`).join('');
+  const rows = calKeywords.map((k, i) => `
+    <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px">
+      <div style="flex:1;font-size:15px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;background:var(--bg)">${kwEsc(k.kw)}</div>
+      <select class="fin" style="flex:0 0 140px;font-size:14px;padding:10px 8px" onchange="kwSetWho(${i}, this.value)">
+        ${members.map(m => `<option value="${kwEsc(m.name)}"${m.name===k.who?' selected':''}>${kwEsc(m.name)}</option>`).join('')}
+      </select>
+      <button class="member-row-del" onclick="kwDel(${i})" title="Remove">✕</button>
+    </div>`).join('');
+  return `
+    <div class="set-card" style="margin-top:16px">
+      <div class="set-section-title">Keywords</div>
+      <p style="font-size:11px;color:var(--muted);margin-bottom:12px">If an invite contains a keyword anywhere (title, description, location, or attendees), it's assigned to that person. Not case-sensitive.</p>
+      ${rows || '<div style="font-size:13px;color:var(--muted);margin-bottom:8px">No keywords yet.</div>'}
+      <div style="display:flex;gap:8px;align-items:center;margin-top:12px;border-top:1px solid var(--border);padding-top:12px">
+        <input class="fin" id="kw-new-text" type="text" placeholder="Keyword or phrase" style="flex:1;font-size:15px;padding:10px 12px" autocomplete="off">
+        <select class="fin" id="kw-new-who" style="flex:0 0 140px;font-size:14px;padding:10px 8px">${memberOpts}</select>
+        <button class="sync-btn" onclick="kwAdd()" style="padding:10px 14px;font-size:13px">Add</button>
+      </div>
+    </div>`;
+}
+
 function applyCalOverrides(){
   evs.forEach(ev => {
     if(!ev.fromGcal) return;
