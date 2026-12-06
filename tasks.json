@@ -374,7 +374,6 @@
     "title": "Clean Zorro's Water Bowl",
     "done": true,
     "doneOn": [
-      "2026-10-05",
       "2026-10-23",
       "2026-10-25",
       "2026-11-16",
@@ -508,7 +507,6 @@
     "title": "Change Zorro's Water Filter",
     "done": true,
     "doneOn": [
-      "2026-10-05",
       "2026-10-23",
       "2026-11-04",
       "2026-11-16",
@@ -1380,9 +1378,7 @@
     "id": 1783017553638,
     "title": "Change Hot Tub Inline Cartridges",
     "done": true,
-    "doneOn": [
-      "2026-10-05"
-    ],
+    "doneOn": [],
     "date": "2026-07-01",
     "recur": "monthly",
     "recurN": 3,
@@ -2103,8 +2099,10 @@
   {
     "id": 1796163521791,
     "title": "Put wrestling matches in the calendar",
-    "done": false,
-    "doneOn": [],
+    "done": true,
+    "doneOn": [
+      "2026-12-06"
+    ],
     "date": "2026-12-01",
     "recur": "",
     "recurN": 1,
