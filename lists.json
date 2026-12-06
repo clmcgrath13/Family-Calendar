@@ -14,11 +14,13 @@
       },
       {
         "t": "croissants",
-        "d": false
+        "d": true,
+        "doneDate": "2026-12-06"
       },
       {
         "t": "snacks & drinks fordelivery guys",
-        "d": false
+        "d": true,
+        "doneDate": "2026-12-06"
       },
       {
         "t": "dish soap",
