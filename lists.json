@@ -148,9 +148,14 @@
       {
         "t": "Molding",
         "d": false
+      },
+      {
+        "t": "White semi gloss spray paint",
+        "d": false
       }
     ],
     "_history": [
+      "White semi gloss spray paint",
       "Molding",
       "Wire staples",
       "interior door",
