@@ -11,21 +11,6 @@
       {
         "t": "parmesean cheese",
         "d": false
-      },
-      {
-        "t": "croissants",
-        "d": true,
-        "doneDate": "2026-12-06"
-      },
-      {
-        "t": "snacks & drinks fordelivery guys",
-        "d": true,
-        "doneDate": "2026-12-06"
-      },
-      {
-        "t": "dish soap",
-        "d": true,
-        "doneDate": "2026-12-06"
       }
     ],
     "_history": [
