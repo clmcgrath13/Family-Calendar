@@ -263,6 +263,10 @@
     "2026-12-03": {
       "name": "Chicken Noodle Soup",
       "type": "custom"
+    },
+    "2026-12-07": {
+      "name": "Chili & Chips",
+      "type": "custom"
     }
   },
   "Ava": {
@@ -460,7 +464,7 @@
   "_mealHistory": {
     "Lentil Soup": 6,
     "Bagel W/ Cream Cheese": 20,
-    "Chili & Chips": 11,
+    "Chili & Chips": 12,
     "Chicken Parm": 1,
     "Pasta": 1,
     "Pasta With Red Sauce": 11,
