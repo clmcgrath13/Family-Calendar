@@ -1411,7 +1411,7 @@ body {
     <svg viewBox="0 0 20 20" fill="none"><path d="M10 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z" stroke="currentColor" stroke-width="1.5"/><path d="M16.5 10c0-.34-.03-.67-.08-1l1.5-1.17-1.5-2.6-1.77.72a6 6 0 00-1.72-1l-.27-1.95h-3l-.27 1.95a6 6 0 00-1.72 1L5.58 5.23l-1.5 2.6 1.5 1.17A6.1 6.1 0 005.5 10c0 .34.03.67.08 1l-1.5 1.17 1.5 2.6 1.77-.72a6 6 0 001.72 1l.27 1.95h3l.27-1.95a6 6 0 001.72-1l1.77.72 1.5-2.6-1.5-1.17c.05-.33.08-.66.08-1z" stroke="currentColor" stroke-width="1.5"/></svg>
     <span class="nav-lbl">Settings</span>
   </button>
-  <div style="font-size:9px;color:#333;text-align:center;padding:4px 0 2px;user-select:none">v13.4</div>
+  <div style="font-size:9px;color:#333;text-align:center;padding:4px 0 2px;user-select:none">v13.5</div>
 </nav>
 
 <!-- Mobile bottom nav (hidden on desktop via CSS) -->
@@ -2084,7 +2084,7 @@ function utb(){
     if(showMobSettings){
       nowBar.style.display = 'flex';
       nowBar.innerHTML = `<div style="font-family:'DM Serif Display',serif;font-size:22px;font-weight:400;color:var(--text)">Settings</div>
-        <div style="font-size:11px;color:var(--muted);font-weight:600;margin-left:6px;align-self:flex-end;padding-bottom:3px">v13.4</div>`;
+        <div style="font-size:11px;color:var(--muted);font-weight:600;margin-left:6px;align-self:flex-end;padding-bottom:3px">v13.5</div>`;
     } else {
       nowBar.style.display = showNow ? 'flex' : 'none';
       if(showNow && nowBar.querySelector('#tb-now-date') === null){
@@ -7081,7 +7081,9 @@ async function calLoad(){
     const raw = atob(d.content.replace(/\n/g,''));
     const json = decodeURIComponent(escape(raw));
     const loaded = JSON.parse(json);
-    if(loaded && typeof loaded==='object') calOverrides = loaded;
+    // calendar.json must be a plain object. An array ([]) silently drops every
+    // named property on save (JSON.stringify ignores them), so coerce to {}.
+    calOverrides = (loaded && typeof loaded==='object' && !Array.isArray(loaded)) ? loaded : {};
     _calLoaded = true;
     calKeywords = Array.isArray(calOverrides._keywords) ? calOverrides._keywords : [];
     applyCalOverrides();
@@ -7092,6 +7094,7 @@ async function calLoad(){
 // Merge calOverrides into the evs array for all GCal events
 // ── KEYWORD ASSIGNMENT (Settings) ──────────────────────────────────────────
 function kwCommit(){
+  if(!calOverrides || Array.isArray(calOverrides)) calOverrides = {};
   calOverrides._keywords = calKeywords;
   calSaveNow();
   if(GCAL_API_KEY) gcalFetch(); // re-map every calendar event with the new keywords
