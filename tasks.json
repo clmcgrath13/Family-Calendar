@@ -2186,5 +2186,20 @@
     "who": [
       "Collin"
     ]
+  },
+  {
+    "id": 1796928965408,
+    "title": "Bring in deck chairs",
+    "done": false,
+    "doneOn": [],
+    "date": "2026-12-10",
+    "recur": "",
+    "recurN": 1,
+    "recurDays": [],
+    "timeOfDay": "",
+    "stayUntilDone": false,
+    "who": [
+      "Dad"
+    ]
   }
 ]
