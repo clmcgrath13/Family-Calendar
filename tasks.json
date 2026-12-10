@@ -2152,8 +2152,10 @@
   {
     "id": 1796750098053,
     "title": "Print paint mixer drill bits",
-    "done": false,
-    "doneOn": [],
+    "done": true,
+    "doneOn": [
+      "2026-12-10"
+    ],
     "date": "2026-12-08",
     "recur": "",
     "recurN": 1,
