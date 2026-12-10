@@ -2135,8 +2135,10 @@
   {
     "id": 1796750082598,
     "title": "Put up Xmas tree",
-    "done": false,
-    "doneOn": [],
+    "done": true,
+    "doneOn": [
+      "2026-12-10"
+    ],
     "date": "2026-12-08",
     "recur": "",
     "recurN": 1,
