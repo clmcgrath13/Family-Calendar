@@ -49,9 +49,7 @@
     "id": 1776338972212,
     "title": "Take out Recycling (cardboard)",
     "done": true,
-    "doneOn": [
-      "2026-12-10"
-    ],
+    "doneOn": [],
     "date": "2026-04-16",
     "recur": "weekly",
     "recurN": 2,
@@ -936,9 +934,7 @@
     "id": 1779116495051,
     "title": "Check water softener",
     "done": true,
-    "doneOn": [
-      "2026-12-10"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -1610,9 +1606,7 @@
     "id": 1785351900442,
     "title": "Windshield wiper fluid",
     "done": true,
-    "doneOn": [
-      "2026-12-10"
-    ],
+    "doneOn": [],
     "date": "2026-07-29",
     "recur": "",
     "recurN": 1,
@@ -2135,10 +2129,8 @@
   {
     "id": 1796750082598,
     "title": "Put up Xmas tree",
-    "done": true,
-    "doneOn": [
-      "2026-12-10"
-    ],
+    "done": false,
+    "doneOn": [],
     "date": "2026-12-08",
     "recur": "",
     "recurN": 1,
@@ -2152,10 +2144,8 @@
   {
     "id": 1796750098053,
     "title": "Print paint mixer drill bits",
-    "done": true,
-    "doneOn": [
-      "2026-12-10"
-    ],
+    "done": false,
+    "doneOn": [],
     "date": "2026-12-08",
     "recur": "",
     "recurN": 1,
@@ -2180,6 +2170,21 @@
     "stayUntilDone": true,
     "who": [
       "Dad"
+    ]
+  },
+  {
+    "id": 1796928950534,
+    "title": "Get firewood",
+    "done": false,
+    "doneOn": [],
+    "date": "2026-12-10",
+    "recur": "",
+    "recurN": 1,
+    "recurDays": [],
+    "timeOfDay": "",
+    "stayUntilDone": false,
+    "who": [
+      "Collin"
     ]
   }
 ]
