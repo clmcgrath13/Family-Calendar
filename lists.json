@@ -15,9 +15,14 @@
       {
         "t": "chomps",
         "d": false
+      },
+      {
+        "t": "Juice",
+        "d": false
       }
     ],
     "_history": [
+      "Juice",
       "dish soap",
       "snacks & drinks fordelivery guys",
       "parmesean cheese",
