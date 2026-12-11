@@ -27,9 +27,14 @@
       {
         "t": "meatloaf",
         "d": false
+      },
+      {
+        "t": "pasta",
+        "d": false
       }
     ],
     "_history": [
+      "pasta",
       "yogurt",
       "Juice",
       "dish soap",
