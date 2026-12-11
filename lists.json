@@ -19,9 +19,14 @@
       {
         "t": "Juice",
         "d": false
+      },
+      {
+        "t": "yogurt",
+        "d": false
       }
     ],
     "_history": [
+      "yogurt",
       "Juice",
       "dish soap",
       "snacks & drinks fordelivery guys",
