@@ -461,12 +461,16 @@
     "2026-12-10": {
       "name": "Fluffy Buttermilk Pancake, Juicy Breakfast Sausages, Crispy Tater Tots, Muffin Bag Meal, Cereal Bag, Bagel Bag with Yogurt and Cheese, PB&J Uncrustable Meal, Ham & Cheese on a Kaiser Roll, French Toast Bite Bento Box, Chicken Caesar Salad",
       "type": "school"
+    },
+    "2026-12-11": {
+      "name": "Pasta With Red Sauce",
+      "type": "custom"
     }
   },
   "_avaCustoms": [
+    "Pasta With Red Sauce",
     "Chili & Chips",
     "Bagel W/ Cream Cheese",
-    "Pasta With Red Sauce",
     "Chicken Noodle Soup",
     "Lentil Soup",
     "Chili",
