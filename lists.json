@@ -37,9 +37,14 @@
         "t": "pasta",
         "d": true,
         "doneDate": "2026-12-12"
+      },
+      {
+        "t": "garlic",
+        "d": false
       }
     ],
     "_history": [
+      "garlic",
       "pasta",
       "yogurt",
       "Juice",
