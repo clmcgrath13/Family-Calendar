@@ -9,34 +9,9 @@
         "d": false
       },
       {
-        "t": "parmesean cheese",
-        "d": true,
-        "doneDate": "2026-12-12"
-      },
-      {
-        "t": "chomps",
-        "d": true,
-        "doneDate": "2026-12-12"
-      },
-      {
         "t": "Juice",
         "d": false,
         "doneDate": null
-      },
-      {
-        "t": "yogurt",
-        "d": true,
-        "doneDate": "2026-12-12"
-      },
-      {
-        "t": "meatloaf",
-        "d": true,
-        "doneDate": "2026-12-12"
-      },
-      {
-        "t": "pasta",
-        "d": true,
-        "doneDate": "2026-12-12"
       },
       {
         "t": "garlic",
