@@ -40,9 +40,14 @@
       {
         "t": "ketchup",
         "d": false
+      },
+      {
+        "t": "box of mini bags of chips",
+        "d": false
       }
     ],
     "_history": [
+      "box of mini bags of chips",
       "ketchup",
       "bbqsauce as soon aspossible",
       "garlic",
