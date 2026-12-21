@@ -25,11 +25,13 @@
       },
       {
         "t": "bbqsauce as soon aspossible",
-        "d": false
+        "d": true,
+        "doneDate": "2026-12-21"
       },
       {
         "t": "milk",
-        "d": false
+        "d": true,
+        "doneDate": "2026-12-21"
       },
       {
         "t": "meatloaf",
