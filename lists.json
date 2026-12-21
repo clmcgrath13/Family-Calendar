@@ -48,9 +48,14 @@
       {
         "t": "seltzer",
         "d": false
+      },
+      {
+        "t": "soup",
+        "d": false
       }
     ],
     "_history": [
+      "soup",
       "box of mini bags of chips",
       "ketchup",
       "bbqsauce as soon aspossible",
