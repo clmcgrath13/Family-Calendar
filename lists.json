@@ -40,9 +40,14 @@
       {
         "t": "steak",
         "d": false
+      },
+      {
+        "t": "ketchup",
+        "d": false
       }
     ],
     "_history": [
+      "ketchup",
       "bbqsauce as soon aspossible",
       "garlic",
       "pasta",
