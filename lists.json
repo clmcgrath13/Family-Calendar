@@ -12,56 +12,6 @@
         "t": "Juice",
         "d": false,
         "doneDate": null
-      },
-      {
-        "t": "garlic",
-        "d": true,
-        "doneDate": "2026-12-21"
-      },
-      {
-        "t": "eggs",
-        "d": true,
-        "doneDate": "2026-12-21"
-      },
-      {
-        "t": "bbqsauce as soon aspossible",
-        "d": true,
-        "doneDate": "2026-12-21"
-      },
-      {
-        "t": "milk",
-        "d": true,
-        "doneDate": "2026-12-21"
-      },
-      {
-        "t": "meatloaf",
-        "d": true,
-        "doneDate": "2026-12-21"
-      },
-      {
-        "t": "steak",
-        "d": true,
-        "doneDate": "2026-12-21"
-      },
-      {
-        "t": "ketchup",
-        "d": true,
-        "doneDate": "2026-12-21"
-      },
-      {
-        "t": "box of mini bags of chips",
-        "d": true,
-        "doneDate": "2026-12-21"
-      },
-      {
-        "t": "seltzer",
-        "d": true,
-        "doneDate": "2026-12-21"
-      },
-      {
-        "t": "soup",
-        "d": true,
-        "doneDate": "2026-12-21"
       }
     ],
     "_history": [
@@ -192,11 +142,6 @@
       {
         "t": "Molding",
         "d": false
-      },
-      {
-        "t": "White semi gloss spray paint",
-        "d": true,
-        "doneDate": "2026-12-21"
       }
     ],
     "_history": [
