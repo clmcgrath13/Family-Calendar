@@ -24,7 +24,8 @@
       },
       {
         "t": "Cinnamon buns",
-        "d": false
+        "d": true,
+        "doneDate": "2026-12-23"
       },
       {
         "t": "Vanilla ice cream",
