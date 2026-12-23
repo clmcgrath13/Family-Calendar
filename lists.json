@@ -30,9 +30,14 @@
         "t": "Vanilla ice cream",
         "d": true,
         "doneDate": "2026-12-23"
+      },
+      {
+        "t": "lemons limes",
+        "d": false
       }
     ],
     "_history": [
+      "lemons limes",
       "Cinnamon buns",
       "Baked brie",
       "Bagel bites",
