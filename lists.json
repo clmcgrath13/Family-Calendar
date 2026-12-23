@@ -10,8 +10,8 @@
       },
       {
         "t": "Juice",
-        "d": false,
-        "doneDate": null
+        "d": true,
+        "doneDate": "2026-12-22"
       }
     ],
     "_history": [
