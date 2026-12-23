@@ -16,9 +16,14 @@
       {
         "t": "Bagel bites",
         "d": false
+      },
+      {
+        "t": "Baked brie",
+        "d": false
       }
     ],
     "_history": [
+      "Baked brie",
       "Bagel bites",
       "soup",
       "box of mini bags of chips",
