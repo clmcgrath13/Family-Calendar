@@ -10,11 +10,13 @@
       },
       {
         "t": "Bagel bites",
-        "d": false
+        "d": true,
+        "doneDate": "2026-12-23"
       },
       {
         "t": "Baked brie",
-        "d": false
+        "d": true,
+        "doneDate": "2026-12-23"
       },
       {
         "t": "tortilla chips",
