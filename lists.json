@@ -12,9 +12,14 @@
         "t": "Juice",
         "d": true,
         "doneDate": "2026-12-22"
+      },
+      {
+        "t": "Bagel bites",
+        "d": false
       }
     ],
     "_history": [
+      "Bagel bites",
       "soup",
       "box of mini bags of chips",
       "ketchup",
