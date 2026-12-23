@@ -19,9 +19,14 @@
       {
         "t": "tortilla chips",
         "d": false
+      },
+      {
+        "t": "Cinnamon buns",
+        "d": false
       }
     ],
     "_history": [
+      "Cinnamon buns",
       "Baked brie",
       "Bagel bites",
       "soup",
