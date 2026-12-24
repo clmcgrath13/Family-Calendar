@@ -9,28 +9,8 @@
         "d": false
       },
       {
-        "t": "Bagel bites",
-        "d": true,
-        "doneDate": "2026-12-23"
-      },
-      {
-        "t": "Baked brie",
-        "d": true,
-        "doneDate": "2026-12-23"
-      },
-      {
         "t": "tortilla chips",
         "d": false
-      },
-      {
-        "t": "Cinnamon buns",
-        "d": true,
-        "doneDate": "2026-12-23"
-      },
-      {
-        "t": "Vanilla ice cream",
-        "d": true,
-        "doneDate": "2026-12-23"
       },
       {
         "t": "lemons limes",
