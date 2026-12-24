@@ -11,17 +11,13 @@
     "who": [
       "Collin"
     ],
-    "doneOn": [
-      "2026-10-23"
-    ]
+    "doneOn": []
   },
   {
     "id": 1776210385833,
     "title": "Call bug and lawn guys about May 9th party",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -256,9 +252,7 @@
     "who": [
       "Dad"
     ],
-    "doneOn": [
-      "2026-10-23"
-    ]
+    "doneOn": []
   },
   {
     "id": 1776040445132,
@@ -373,7 +367,6 @@
     "title": "Clean Zorro's Water Bowl",
     "done": true,
     "doneOn": [
-      "2026-10-23",
       "2026-10-25",
       "2026-11-16",
       "2026-11-29",
@@ -401,7 +394,9 @@
     "who": [
       "Ava"
     ],
-    "doneOn": []
+    "doneOn": [
+      "2026-12-24"
+    ]
   },
   {
     "id": 1775696663826,
@@ -433,9 +428,7 @@
     "who": [
       "Dad"
     ],
-    "doneOn": [
-      "2026-10-23"
-    ]
+    "doneOn": []
   },
   {
     "id": 1775756044638,
@@ -465,9 +458,7 @@
     "who": [
       "Dad"
     ],
-    "doneOn": [
-      "2026-10-23"
-    ]
+    "doneOn": []
   },
   {
     "id": 1775826092780,
@@ -482,9 +473,7 @@
       "Mom",
       "Dad"
     ],
-    "doneOn": [
-      "2026-10-23"
-    ]
+    "doneOn": []
   },
   {
     "id": 1775826152755,
@@ -498,16 +487,13 @@
     "who": [
       "Dad"
     ],
-    "doneOn": [
-      "2026-10-23"
-    ]
+    "doneOn": []
   },
   {
     "id": 1775828477429,
     "title": "Change Zorro's Water Filter",
     "done": true,
     "doneOn": [
-      "2026-10-23",
       "2026-11-04",
       "2026-11-16",
       "2026-12-03"
@@ -574,9 +560,7 @@
     "id": 1775919233714,
     "title": "Move rocks from driveway to the woods",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -606,9 +590,7 @@
     "id": 1776107853789,
     "title": "Bring a box of seltzer up to the office",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -623,9 +605,7 @@
     "id": 1776042670985,
     "title": "Organize your sports drawer",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -640,9 +620,7 @@
     "id": 1775919246479,
     "title": "Throw away garbage in your workbench area in the garage",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -657,9 +635,7 @@
     "id": 1776002459364,
     "title": "Clean up the driveway",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -674,9 +650,7 @@
     "id": 1776002477717,
     "title": "fix fence for zorro",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -723,9 +697,7 @@
     "id": 1776128557614,
     "title": "Clean your room",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -757,9 +729,7 @@
     "id": 1776127817480,
     "title": "Hang up your tools on your workbench in the garage",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -917,9 +887,7 @@
     "id": 1779115099860,
     "title": "Bug stickies in kitchen",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -966,9 +934,7 @@
     "id": 1779189547173,
     "title": "put your clothes away",
     "done": true,
-    "doneOn": [
-      "2026-10-23"
-    ],
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
