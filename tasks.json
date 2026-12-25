@@ -772,10 +772,8 @@
   {
     "id": 1776127835922,
     "title": "put away your fishing stuff by your workbench in the garage",
-    "done": true,
-    "doneOn": [
-      "2026-12-25"
-    ],
+    "done": false,
+    "doneOn": [],
     "date": "",
     "recur": "",
     "recurN": 1,
