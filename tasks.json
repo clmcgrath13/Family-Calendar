@@ -573,7 +573,9 @@
     "id": 1775919233714,
     "title": "Move rocks from driveway to the woods",
     "done": true,
-    "doneOn": [],
+    "doneOn": [
+      "2026-12-25"
+    ],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -602,7 +604,7 @@
   {
     "id": 1776107853789,
     "title": "Bring a box of seltzer up to the office",
-    "done": true,
+    "done": false,
     "doneOn": [],
     "date": "",
     "recur": "",
@@ -618,7 +620,9 @@
     "id": 1776042670985,
     "title": "Organize your sports drawer",
     "done": true,
-    "doneOn": [],
+    "doneOn": [
+      "2026-12-25"
+    ],
     "date": "",
     "recur": "",
     "recurN": 1,
