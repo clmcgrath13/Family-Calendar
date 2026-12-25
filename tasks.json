@@ -17,7 +17,9 @@
     "id": 1776210385833,
     "title": "Call bug and lawn guys about May 9th party",
     "done": true,
-    "doneOn": [],
+    "doneOn": [
+      "2026-12-25"
+    ],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -367,7 +369,6 @@
     "title": "Clean Zorro's Water Bowl",
     "done": true,
     "doneOn": [
-      "2026-10-25",
       "2026-11-16",
       "2026-11-29",
       "2026-12-08"
@@ -1239,9 +1240,7 @@
     "id": 1792782494508,
     "title": "set up dehumidifier in basement",
     "done": true,
-    "doneOn": [
-      "2026-10-25"
-    ],
+    "doneOn": [],
     "date": "2026-10-23",
     "recur": "",
     "recurN": 1,
@@ -1803,9 +1802,7 @@
     "id": 1792782557291,
     "title": "bring metal to dump",
     "done": true,
-    "doneOn": [
-      "2026-10-25"
-    ],
+    "doneOn": [],
     "date": "2026-10-23",
     "recur": "",
     "recurN": 1,
