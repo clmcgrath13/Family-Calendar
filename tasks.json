@@ -371,7 +371,8 @@
     "doneOn": [
       "2026-11-16",
       "2026-11-29",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-25"
     ],
     "date": "2026-04-12",
     "recur": "weekly",
@@ -429,7 +430,9 @@
     "who": [
       "Dad"
     ],
-    "doneOn": []
+    "doneOn": [
+      "2026-12-25"
+    ]
   },
   {
     "id": 1775756044638,
@@ -459,7 +462,9 @@
     "who": [
       "Dad"
     ],
-    "doneOn": []
+    "doneOn": [
+      "2026-12-25"
+    ]
   },
   {
     "id": 1775826092780,
@@ -474,7 +479,9 @@
       "Mom",
       "Dad"
     ],
-    "doneOn": []
+    "doneOn": [
+      "2026-12-25"
+    ]
   },
   {
     "id": 1775826152755,
@@ -488,7 +495,9 @@
     "who": [
       "Dad"
     ],
-    "doneOn": []
+    "doneOn": [
+      "2026-12-25"
+    ]
   },
   {
     "id": 1775828477429,
@@ -497,7 +506,8 @@
     "doneOn": [
       "2026-11-04",
       "2026-11-16",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-25"
     ],
     "date": "2026-04-19",
     "recur": "weekly",
@@ -810,7 +820,8 @@
     "title": "Change Hot Tub Filter",
     "done": true,
     "doneOn": [
-      "2026-11-16"
+      "2026-11-16",
+      "2026-12-25"
     ],
     "date": "2026-05-15",
     "recur": "weekly",
@@ -888,7 +899,9 @@
     "id": 1779115099860,
     "title": "Bug stickies in kitchen",
     "done": true,
-    "doneOn": [],
+    "doneOn": [
+      "2026-12-25"
+    ],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -903,7 +916,9 @@
     "id": 1779116495051,
     "title": "Check water softener",
     "done": true,
-    "doneOn": [],
+    "doneOn": [
+      "2026-12-25"
+    ],
     "date": "",
     "recur": "",
     "recurN": 1,
@@ -1571,7 +1586,9 @@
     "id": 1785351900442,
     "title": "Windshield wiper fluid",
     "done": true,
-    "doneOn": [],
+    "doneOn": [
+      "2026-12-25"
+    ],
     "date": "2026-07-29",
     "recur": "",
     "recurN": 1,
@@ -1649,8 +1666,10 @@
   {
     "id": 1786974984478,
     "title": "Properly label fuses in basement",
-    "done": false,
-    "doneOn": [],
+    "done": true,
+    "doneOn": [
+      "2026-12-25"
+    ],
     "date": "2026-08-17",
     "recur": "",
     "recurN": 1,
