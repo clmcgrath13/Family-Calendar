@@ -11,16 +11,6 @@
       {
         "t": "tortilla chips",
         "d": false
-      },
-      {
-        "t": "lemons limes",
-        "d": true,
-        "doneDate": "2026-12-25"
-      },
-      {
-        "t": "crackers",
-        "d": true,
-        "doneDate": "2026-12-25"
       }
     ],
     "_history": [
