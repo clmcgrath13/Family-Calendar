@@ -23,6 +23,10 @@
       {
         "t": "chicken thighs",
         "d": false
+      },
+      {
+        "t": "Steak",
+        "d": false
       }
     ],
     "_history": [
